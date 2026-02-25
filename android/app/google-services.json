@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1046946028082",
+    "project_id": "umardev-c7373",
+    "storage_bucket": "umardev-c7373.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1046946028082:android:d554ef6a245156f08a3a2b",
+        "android_client_info": {
+          "package_name": "com.example.u_1stweb"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTnsygxqGD7zpVBRByDAo5gF3kmhFAhl0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
